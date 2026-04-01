@@ -1,0 +1,85 @@
+Analysis Examples for Data Analysis AI System
+
+This directory contains example analysis patterns and documentation that the RAG system can retrieve.
+
+Example 1: Exploratory Data Analysis (EDA) Workflow
+====================================================
+
+When analyzing a new dataset:
+1. Start with dataset overview - shape, columns, dtypes
+2. Check for missing values - identify gaps in data
+3. Generate summary statistics - understand distributions
+4. Create visualizations - spot patterns
+5. Identify outliers - flag unusual values
+6. Examine correlations - find relationships between variables
+
+Tools used: explore_dataset(), calculate_statistics(), detect_outliers(), compute_correlation()
+
+
+Example 2: Comparative Analysis
+================================
+
+When comparing groups or categories:
+1. Load and filter data by category
+2. Calculate statistics for each group separately
+3. Compare means, medians, and distributions
+4. Perform statistical tests (t-tests, chi-square)
+5. Visualize differences
+6. Report findings with confidence levels
+
+Tools used: filter_data(), aggregate_data(), perform_hypothesis_test()
+
+
+Example 3: Anomaly Detection
+=============================
+
+When looking for unusual patterns:
+1. Identify the column of interest
+2. Use IQR method for robust outlier detection
+3. Alternative: Z-score method for normal distributions
+4. Flag outliers with percentage metrics
+5. Investigate causes of anomalies
+6. Determine if outliers should be removed or investigated
+
+Tools used: detect_outliers(), categorical_analysis()
+
+
+Example 4: Trend Analysis with Time Series
+===========================================
+
+When analyzing trends over time:
+1. Ensure data is time-sorted
+2. Calculate rolling averages
+3. Identify seasonality patterns
+4. Perform trend decomposition
+5. Make predictions for future periods
+6. Quantify trend strength
+
+Tools used: sort_and_limit(), aggregate_data(), compute_correlation()
+
+
+Example 5: Categorical Analysis
+================================
+
+When dealing with categorical variables:
+1. Get unique value counts
+2. Calculate percentages and proportions
+3. Create cross-tabulations
+4. Identify category distributions
+5. Find category relationships
+6. Prepare for grouping operations
+
+Tools used: categorical_analysis(), cross_tabulation()
+
+
+Best Practices
+==============
+
+- Always start with explore_dataset() to understand structure
+- Handle missing values explicitly
+- Check data types before analysis
+- Document assumptions in analysis
+- Validate findings with multiple methods
+- Report confidence levels and limitations
+- Consider data quality issues
+- Explain findings in business context
